@@ -1,11 +1,10 @@
 # From slow redistribution to collective switching: self-consistent feedback and state selection
 
-Run any entry in MATLAB R2024b (base MATLAB). Each script computes its results from the model and writes to `generated_figures/`. No input files are needed.
+Run any entry in MATLAB. Each script computes its results from the model and writes to `generated_figures/`. No input files are needed.
 
 ```matlab
 run('fig4.m')
 run('fig7.m')
-run('tableS1.m')
 ```
 
 | Script | Output |
@@ -22,7 +21,6 @@ run('tableS1.m')
 | `figS2.m` | Control progress and event ordering |
 | `figS3.m` | Readout sensitivity |
 | `figS4.m` | Endpoint maps by initial weight |
-| `tableS1.m` | Preparation table and two right-basin checks from Sec. S5 |
 
 Figures are exported as PDF and PNG. The workspace variable `result` contains the numerical output. Figures 7 and S1 also write the 22 matched-grid tests to CSV. Common settings are in `function/release_config.m`.
 
